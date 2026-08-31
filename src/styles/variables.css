@@ -1,0 +1,37 @@
+:root {
+  /* -- Palette -------------------------------------------------- */
+  --ink: #14181c;
+  --ink-soft: #1b2327;
+  --paper: #f6f4ef;
+  --paper-raised: #ffffff;
+  --canvas: #efece4;
+  --brass: #b08d57;
+  --brass-hover: #9c7a46;
+  --brass-bright: #c9a670;
+  --moss: #3b4a3f;
+  --stone: #e3ddd0;
+  --stone-line: #e6e1d5;
+  --ash: #6b6a63;
+  --ash-soft: #9a988e;
+  --live-dot: #4c7a5b;
+  --danger: #a34633;
+
+  /* -- Type ------------------------------------------------------ */
+  --font-display: "Fraunces", "Iowan Old Style", serif;
+  --font-body: "Work Sans", "Helvetica Neue", sans-serif;
+
+  /* -- Scale ------------------------------------------------------ */
+  --space-1: 0.4rem;
+  --space-2: 0.8rem;
+  --space-3: 1.4rem;
+  --space-4: 2.2rem;
+  --space-5: 3.4rem;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-pill: 999px;
+
+  --shadow-panel: 0 1px 2px rgba(20, 24, 22, 0.04), 0 16px 36px -18px rgba(20, 24, 22, 0.14);
+  --shadow-card: 0 1px 1px rgba(20, 24, 22, 0.05), 0 30px 60px -22px rgba(20, 24, 22, 0.35);
+}
+
